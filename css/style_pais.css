@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color:antiquewhite;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 4;
+}
+
+.comida {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.comida ul {list-style: none;}
+
+.comida a{
+  border: 2px solid #723900 ;
+  background-color: #dc6e00;
+  color: white;
+  text-decoration: none;
+}
+
+.comida a:hover {
+  color: black;
+  padding: 2px;
+}
+
+.comida hr {
+  border: none;
+  height: 2px;
+  background-color: black;
+}
